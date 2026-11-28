@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SD NEGERI 2 PUTREN — Kabupaten Nganjuk, Jawa Timur</title>
+  <meta name="description" content="Portal informasi resmi SD Negeri 2 Putren (NPSN 20512918), Desa Putren, Kecamatan Sukomoro, Kabupaten Nganjuk, Provinsi Jawa Timur." />
+
+  <!-- Google Fonts: Newsreader (Serif Editorial) & IBM Plex Sans (Institusional & Tabel) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Konfigurasi Palet Warna Hijau Muda Institusional & Aksen Bingkai Emas Halus -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Newsreader"', 'Georgia', 'Cambria', 'serif'],
+            sans: ['"IBM Plex Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            paper: '#FAFBF8',
+            ink: '#2C3E34',
+            deep: '#1A3628',
+            muted: '#4B5E52',
+            rule: '#D4E2D8',
+            sage: {
+              light: '#E6F2EA',
+              bar: '#D7EBDE',
+              DEFAULT: '#5BA37A',
+              hover: '#4A8F68',
+            },
+            gold: {
+              DEFAULT: '#C4A052',
+              dark: '#B89344',
+              soft: '#FBF7EC',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-paper text-ink font-sans antialiased selection:bg-sage selection:text-white overflow-x-hidden">
+
+  <!-- ==================== 1. TOP UTILITY BAR ==================== -->
+  <div class="bg-sage-bar text-deep text-xs border-b-[1.5px] border-gold">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5">
+      <div class="font-medium tracking-wide flex flex-wrap items-center gap-x-2 gap-y-1">
+        <span>NPSN <strong class="font-semibold">20512918</strong></span>
+        <span class="text-gold-dark" aria-hidden="true">&bull;</span>
+        <span>Kab. Nganjuk, Jawa Timur</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+        <a href="tel:081232018686" class="hover:text-sage-hover transition-colors font-medium">Telp: 0812-3201-8686</a>
+        <span class="text-gold-dark" aria-hidden="true">&bull;</span>
+        <a href="mailto:info@sdn2putren.sch.id" class="hover:text-sage-hover transition-colors font-medium">Email: info@sdn2putren.sch.id</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. NAVIGASI STICKY ==================== -->
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-sm border-b border-rule">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Monogram & Identitas Sekolah -->
+        <a href="#beranda" class="flex items-center gap-3.5 group focus:outline-none">
+          <!-- Monogram kotak 'SDN 2' berbingkai emas tipis -->
+          <div class="p-[2px] border border-gold rounded-[3px] shrink-0 bg-paper">
+            <div class="w-10 h-10 bg-sage text-white flex flex-col items-center justify-center rounded-[2px]">
+              <span class="font-serif text-[12px] font-bold leading-none tracking-wide">SDN</span>
+              <span class="font-sans text-[11px] font-bold leading-tight text-gold-soft border-t border-white/40 pt-0.5 mt-0.5 px-1.5">2</span>
+            </div>
+          </div>
+          <div>
+            <span class="block font-serif text-lg sm:text-xl font-bold text-ink tracking-tight leading-tight group-hover:text-sage-hover transition-colors">
+              SD NEGERI 2 PUTREN
+            </span>
+            <span class="block text-xs text-muted font-medium">
+              Kec. Sukomoro, Kab. Nganjuk
+            </span>
+          </div>
+        </a>
+
+        <!-- Tautan Navigasi Desktop -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Navigasi Utama">
+          <a href="#beranda" class="text-sm font-medium text-ink hover:text-sage-hover transition-colors py-1">Beranda</a>
+          <a href="#profil" class="text-sm font-medium text-ink hover:text-sage-hover transition-colors py-1">Profil &amp; Data</a>
+          <a href="#sarana" class="text-sm font-medium text-ink hover:text-sage-hover transition-colors py-1">Layanan &amp; Sarana</a>
+          <a href="#kontak" class="text-sm font-medium text-ink hover:text-sage-hover transition-colors py-1">Lokasi &amp; Kontak</a>
+          <a href="#formulir-ppdb" class="ml-1 inline-flex items-center justify-center px-4 py-2.5 bg-sage hover:bg-sage-hover text-white text-xs font-semibold tracking-wide uppercase border border-gold rounded-[3px] transition-colors">
+            Tanya PPDB
+          </a>
+        </nav>
+
+        <!-- Tombol Menu Mobile -->
+        <button id="mobile-menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="lg:hidden p-2.5 text-deep border border-rule hover:border-gold rounded-[3px] bg-paper focus:outline-none">
+          <svg id="icon-hamburger" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="square" stroke-linejoin="miter" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="square" stroke-linejoin="miter" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-paper border-t border-rule">
+      <nav class="max-w-6xl mx-auto px-4 py-3 divide-y divide-rule/70" aria-label="Navigasi Mobile">
+        <a href="#beranda" class="mobile-link block py-3 text-sm font-medium text-ink hover:text-sage-hover">Beranda</a>
+        <a href="#profil" class="mobile-link block py-3 text-sm font-medium text-ink hover:text-sage-hover">Profil &amp; Data</a>
+        <a href="#sarana" class="mobile-link block py-3 text-sm font-medium text-ink hover:text-sage-hover">Layanan &amp; Sarana</a>
+        <a href="#kontak" class="mobile-link block py-3 text-sm font-medium text-ink hover:text-sage-hover">Lokasi &amp; Kontak</a>
+        <div class="pt-3 pb-1">
+          <a href="#formulir-ppdb" class="mobile-link block w-full text-center px-4 py-2.5 bg-sage hover:bg-sage-hover text-white text-xs font-semibold uppercase tracking-wide border border-gold rounded-[3px]">
+            Tanya PPDB
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 3. HERO SECTION (ASIMETRIS EDITORIAL) ==================== -->
+    <section id="beranda" class="bg-paper border-b border-rule py-12 sm:py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Kolom Kiri (7 kolom): Identitas & Pengantar Resmi -->
+          <div class="lg:col-span-7">
+            <!-- Label resmi dengan garis aksen emas pendek -->
+            <div class="inline-flex items-center gap-3 mb-5">
+              <span class="w-9 h-[2px] bg-gold inline-block" aria-hidden="true"></span>
+              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-sage-hover">
+                Sekolah Dasar Negeri &bull; Bebas Iuran / BOS
+              </p>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl font-semibold text-deep leading-[1.15] tracking-tight">
+              SD Negeri 2 Putren
+            </h1>
+
+            <p class="mt-5 text-base sm:text-[17px] text-muted leading-relaxed max-w-2xl">
+              Satuan pendidikan dasar negeri di Ds. Putren, Kec. Sukomoro, Kab. Nganjuk yang berkomitmen menyelenggarakan pendidikan dasar secara terbuka, tertib, dan bebas iuran. Dikelola secara mandiri melalui <strong class="text-deep font-semibold">Manajemen Berbasis Sekolah (MBS)</strong> bersama dukungan Dana BOS Pemerintah Daerah.
+            </p>
+
+            <!-- Dua Tombol Aksi Utama -->
+            <div class="mt-8 flex flex-wrap items-center gap-3.5">
+              <a href="#formulir-ppdb" class="inline-flex items-center justify-center px-6 py-3 bg-sage hover:bg-sage-hover text-white text-sm font-semibold rounded-[3px] border border-sage-hover transition-colors">
+                Informasi PPDB
+              </a>
+              <a href="#profil" class="inline-flex items-center justify-center px-6 py-3 bg-white hover:bg-sage-light text-deep text-sm font-semibold border border-rule border-b-2 border-b-gold hover:border-sage rounded-[3px] transition-colors">
+                Lihat Profil Sekolah
+              </a>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan (5 kolom): Papan Informasi Sekolah dengan Bingkai Ganda Emas Tipis -->
+          <aside class="lg:col-span-5 bg-sage-light border border-gold rounded-[4px] p-1.5">
+            <!-- Bingkai Dalam Emas Tipis -->
+            <div class="border border-gold/80 rounded-[3px] bg-sage-light overflow-hidden">
+              <!-- Header Papan Informasi -->
+              <div class="bg-sage-bar px-5 py-4 border-b border-gold/70 flex items-center justify-between gap-2">
+                <div>
+                  <p class="text-[11px] font-semibold uppercase tracking-[0.15em] text-sage-hover">
+                    Ringkasan Satuan Pendidikan
+                  </p>
+                  <h2 class="font-serif text-lg font-semibold text-deep mt-0.5">
+                    Papan Informasi Sekolah
+                  </h2>
+                </div>
+                <span class="px-2.5 py-1 text-[11px] font-semibold bg-paper text-deep border border-gold/80 rounded-[2px] shrink-0">
+              <!-- 5 Ringkasan Utama -->
+              <dl class="px-5 py-2 divide-y divide-rule text-sm bg-paper/75">
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-muted shrink-0">Status Sekolah</dt>
+                  <dd class="font-semibold text-deep text-right">Negeri (Pemerintah Daerah)</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-muted shrink-0">Waktu Belajar</dt>
+                  <dd class="font-semibold text-deep text-right">Pagi / 6 Hari</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-muted shrink-0">Iuran Bulanan / Tahunan</dt>
+                  <dd class="font-semibold text-sage-hover text-right">Rp 0 (Menerima BOS)</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-muted shrink-0">Pengelolaan (MBS)</dt>
+                  <dd class="font-semibold text-deep text-right">Aktif (Ya)</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-muted shrink-0">SK Pendirian</dt>
+                  <dd class="font-semibold text-deep text-right">PERBUP/23/2018 (2 April 2018)</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROFIL & DATA POKOK SEKOLAH ==================== -->
+    <section id="profil" class="bg-sage-light border-b border-rule py-14 sm:py-20 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header Seksi dengan Garis Aksen Emas Pendek -->
+        <div class="max-w-3xl mb-10">
+          <div class="w-12 h-[2px] bg-gold mb-3" aria-hidden="true"></div>
+          <p class="text-xs font-semibold uppercase tracking-[0.15em] text-sage-hover">
+            Identitas &amp; Legalitas Resmi
+          </p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink mt-1.5 leading-snug">
+            Profil &amp; Data Pokok Sekolah
+          </h2>
+          <p class="mt-2.5 text-[15px] text-muted leading-relaxed">
+            Data kelembagaan dan penyelenggaraan resmi SD Negeri 2 Putren sesuai arsip satuan pendidikan Pemerintah Daerah Kabupaten Nganjuk.
+          </p>
+        </div>
+
+        <!-- Kartu Tabel Formal Institusional berbingkai emas tipis 1px -->
+        <div class="bg-paper border border-gold/85 rounded-[3px] overflow-hidden">
+          <!-- Baris Judul Dokumen -->
+          <div class="px-5 sm:px-6 py-4 bg-sage-bar border-b border-rule flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <h3 class="font-serif text-lg font-semibold text-deep">
+              Catatan Pokok Satuan Pendidikan
+            </h3>
+            <span class="inline-flex items-center px-2.5 py-1 text-xs font-semibold text-deep bg-paper border border-gold/80 rounded-[2px] w-fit">
+              SK: PERBUP/23/2018
+            </span>
+          </div>
+
+          <!-- Tabel 2 Kolom Terkelompok -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-rule">
+            <!-- Kelompok Kiri: Identitas & Legalitas -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <tbody class="divide-y divide-rule">
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted w-5/12 align-top bg-sage-light/45">Nama Sekolah</th>
+                    <td class="py-3.5 px-5 sm:px-6 font-semibold text-ink">SD NEGERI 2 PUTREN</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">NPSN</th>
+                    <td class="py-3.5 px-5 sm:px-6 font-semibold text-ink font-mono">20512918</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">Jenjang &amp; Status</th>
+                    <td class="py-3.5 px-5 sm:px-6 text-ink">SD / Negeri (Milik Pemerintah Daerah)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">Alamat</th>
+                    <td class="py-3.5 px-5 sm:px-6 text-ink leading-relaxed">
+                      Ds. Putren, Kel. Putren, Kec. Sukomoro, Kab. Nganjuk, Prov. Jawa Timur, Kode Pos 64481
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">SK Pendirian &amp; Izin Operasional</th>
+                    <td class="py-3.5 px-5 sm:px-6 text-ink">PERBUP/23/2018 (Tanggal 2018-04-02)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">SK Pendirian &amp; Izin Operasional</th>
+                    <td class="py-3.5 px-5 sm:px-6 text-ink">PERBUP/23/2018 (Tanggal 2 April 2018)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Kelompok Kanan: Penyelenggaraan & Tata Kelola -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <tbody class="divide-y divide-rule">
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted w-5/12 align-top bg-sage-light/45">Manajemen Berbasis Sekolah (MBS)</th>
+                    <td class="py-3.5 px-5 sm:px-6 font-semibold text-ink">Ya</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">Iuran Tahunan &amp; Bulanan</th>
+                    <td class="py-3.5 px-5 sm:px-6 font-semibold text-sage-hover">Rp 0 (Bebas Iuran)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">Penerima Dana BOS</th>
+                    <td class="py-3.5 px-5 sm:px-6 font-semibold text-sage-hover">Ya</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">Waktu Penyelenggaraan</th>
+                    <td class="py-3.5 px-5 sm:px-6 text-ink">Pagi / 6 Hari</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-3.5 px-5 sm:px-6 font-medium text-muted align-top bg-sage-light/45">Sertifikasi ISO</th>
+                    <td class="py-3.5 px-5 sm:px-6 text-ink">Belum Bersertifikat</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 5. LAYANAN & SARANA PENUNJANG ==================== -->
+    <section id="sarana" class="bg-paper border-b border-rule py-14 sm:py-20 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header Seksi -->
+        <div class="max-w-3xl mb-10">
+          <div class="w-12 h-[2px] bg-gold mb-3" aria-hidden="true"></div>
+          <p class="text-xs font-semibold uppercase tracking-[0.15em] text-sage-hover">
+            Dukungan Operasional Sekolah
+          </p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink mt-1.5 leading-snug">
+            Layanan &amp; Sarana Penunjang
+          </h2>
+          <p class="mt-2.5 text-[15px] text-muted leading-relaxed">
+            Penyelenggaraan pendidikan di SD Negeri 2 Putren didukung oleh kebijakan bebas biaya serta infrastruktur operasional yang memadai untuk kegiatan belajar mengajar sehari-hari.
+          </p>
+        </div>
+
+        <!-- Grid 4 Kartu Bersih Berbingkai Tipis dengan Aksen Emas Halus -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Kartu 1 -->
+          <article class="bg-white border border-rule border-t-2 border-t-gold rounded-[3px] p-6">
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-sage-hover bg-sage-light px-2.5 py-1 rounded-[2px] border border-rule">
+                01 &bull; Pembiayaan
+              </span>
+              <span class="text-xs font-semibold text-gold-dark font-mono">Rp 0 / BOS</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-ink">
+              Bebas Iuran &amp; Dukungan BOS
+            </h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Iuran bulanan maupun tahunan peserta didik sebesar Rp 0. Operasional pembelajaran dan kegiatan sekolah didukung penuh oleh Dana Bantuan Operasional Sekolah (BOS) dari Pemerintah.
+            </p>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article class="bg-white border border-rule border-t-2 border-t-gold rounded-[3px] p-6">
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-sage-hover bg-sage-light px-2.5 py-1 rounded-[2px] border border-rule">
+                02 &bull; Jadwal KBM
+              </span>
+              <span class="text-xs font-semibold text-gold-dark font-mono">Pagi / 6 Hari</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-ink">
+              Waktu Belajar Pagi (6 Hari)
+            </h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Kegiatan belajar mengajar diselenggarakan secara rutin pada pagi hari selama enam hari dalam seminggu (Senin hingga Sabtu) agar peserta didik dapat belajar dalam suasana yang segar dan kondusif.
+            </p>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article class="bg-white border border-rule border-t-2 border-t-gold rounded-[3px] p-6">
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-sage-hover bg-sage-light px-2.5 py-1 rounded-[2px] border border-rule">
+                03 &bull; Konektivitas
+              </span>
+              <span class="text-xs font-semibold text-gold-dark font-mono">iConnect</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-ink">
+              Koneksi Internet iConnect
+            </h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Lingkungan sekolah telah terhubung dengan layanan akses internet iConnect untuk mendukung kelancaran tata usaha, pelaporan administrasi sekolah, serta kebutuhan pembelajaran digital.
+            </p>
+          </article>
+
+          <!-- Kartu 4 -->
+          <article class="bg-white border border-rule border-t-2 border-t-gold rounded-[3px] p-6">
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-sage-hover bg-sage-light px-2.5 py-1 rounded-[2px] border border-rule">
+                04 &bull; Infrastruktur
+              </span>
+              <span class="text-xs font-semibold text-gold-dark font-mono">PLN 2.200W</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-ink">
+              Daya Listrik PLN 2.200 Watt
+            </h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Didukung sumber listrik PLN dengan kapasitas daya 2.200 Watt yang memadai untuk menunjang penerangan ruang kelas, perangkat pembelajaran, serta operasional ruang kantor guru.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. LOKASI & KONTAK SEKOLAH ==================== -->
+    <section id="kontak" class="bg-sage-light py-14 sm:py-20 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header Seksi Kontak -->
+        <div class="max-w-2xl mb-10">
+          <div class="w-12 h-[2px] bg-gold mb-3" aria-hidden="true"></div>
+          <p class="text-xs font-semibold uppercase tracking-[0.15em] text-sage-hover">
+            Lokasi &amp; Layanan Informasi
+          </p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink mt-1.5 leading-snug">
+            Lokasi &amp; Kontak Resmi Sekolah
+          </h2>
+          <p class="mt-2.5 text-[15px] text-muted leading-relaxed">
+            Orang tua, calon wali murid, maupun masyarakat dapat menghubungi tata usaha SD Negeri 2 Putren secara langsung atau menyampaikan pertanyaan melalui formulir di samping.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Kolom Kiri (6 kolom): Peta Berbingkai Emas & Rincian Kontak -->
+          <div class="lg:col-span-6 space-y-6">
+            <!-- Peta Lokasi Interaktif dengan Bingkai Emas Tipis 1px -->
+            <div class="bg-paper border border-gold rounded-[3px] overflow-hidden">
+              <div class="h-64 sm:h-72 w-full bg-sage-bar/40">
+                <iframe
+                  title="Peta Lokasi SD Negeri 2 Putren"
+                  src="https://maps.google.com/maps?q=-7.5816,111.9249&hl=id&z=16&output=embed"
+                  class="w-full h-full border-0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="px-4 py-3 bg-paper border-t border-rule flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="text-muted">Koordinat Geografis: <strong class="text-ink font-mono">-7.5816, 111.9249</strong></span>
+                <a href="https://www.google.com/maps?q=-7.5816,111.9249" target="_blank" rel="noopener noreferrer" class="font-semibold text-sage-hover hover:text-deep underline underline-offset-2">
+                  Buka di Google Maps &rarr;
+                </a>
+              </div>
+            </div>
+
+            <!-- Rincian Kontak Resmi -->
+            <div class="bg-paper border border-rule rounded-[3px] divide-y divide-rule">
+              <div class="p-5">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-muted">Alamat Lengkap</h3>
+                <p class="mt-1.5 text-sm font-medium text-ink leading-relaxed">
+                  Ds. Putren, Kel. Putren, Kec. Sukomoro, Kab. Nganjuk, Prov. Jawa Timur, Kode Pos 64481
+                </p>
+              </div>
+
+              <div class="p-5">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-muted">Telepon &amp; WhatsApp</h3>
+                <p class="mt-1 text-base font-semibold text-ink font-mono">081232018686</p>
+                <div class="mt-3 flex flex-wrap gap-2.5">
+                  <a href="tel:081232018686" class="inline-flex items-center px-3.5 py-2 text-xs font-semibold bg-white border border-rule hover:border-sage text-deep rounded-[3px] transition-colors">
+                    Telepon Langsung
+                  </a>
+                  <a href="https://wa.me/6281232018686?text=Assalamu'alaikum%20/%20Selamat%20pagi%20SD%20Negeri%202%20Putren,%20saya%20ingin%20bertanya%20mengenai%20informasi%20sekolah." target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3.5 py-2 text-xs font-semibold bg-sage hover:bg-sage-hover text-white border border-gold/80 rounded-[3px] transition-colors">
+                    Hubungi via WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <div class="p-5">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-muted">Surat Elektronik (Email)</h3>
+                <p class="mt-1 text-sm font-semibold text-ink break-all">info@sdn2putren.sch.id</p>
+                <div class="mt-3 flex flex-wrap gap-2.5">
+                  <a href="mailto:info@sdn2putren.sch.id" class="inline-flex items-center px-3.5 py-2 text-xs font-semibold bg-white border border-rule hover:border-sage text-deep rounded-[3px] transition-colors">
+                    Kirim Email
+                  </a>
+                  <button type="button" id="copy-email-btn" class="inline-flex items-center px-3.5 py-2 text-xs font-semibold bg-gold-soft border border-gold hover:bg-white text-deep rounded-[3px] transition-colors">
+                    Salin Email
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan (6 kolom): Formulir Pertanyaan Orang Tua / Informasi PPDB -->
+          <div id="formulir-ppdb" class="lg:col-span-6 scroll-mt-24">
+            <div class="bg-paper border border-gold/85 rounded-[3px] p-6 sm:p-8">
+              <div class="pb-4 mb-6 border-b border-rule">
+                <h3 class="font-serif text-xl font-semibold text-deep">
+                  Formulir Pertanyaan Orang Tua / Informasi PPDB
+                </h3>
+                <p class="text-xs text-muted mt-1 leading-relaxed">
+                  Pesan yang Anda kirim melalui formulir ini akan langsung diteruskan ke WhatsApp resmi tata usaha SD Negeri 2 Putren untuk ditindaklanjuti pada jam operasional sekolah.
+                </p>
+              </div>
+
+              <!-- Notifikasi Konfirmasi Sukses -->
+              <div id="form-success" class="hidden mb-6 p-4 bg-sage-light border border-sage/50 border-l-4 border-l-sage rounded-[3px] text-sm">
+                <p class="font-semibold text-deep">Pesan Berhasil Terkirim ke WhatsApp Sekolah</p>
+                <p class="mt-1 text-xs leading-relaxed text-ink">
+                  Terima kasih. Pertanyaan Anda telah terkirim langsung ke WhatsApp resmi SD Negeri 2 Putren (<strong class="font-semibold">0812-3201-8686</strong>). Pihak tata usaha akan segera menghubungi Anda kembali.
+                </p>
+              </div>
+
+              <!-- Notifikasi Validasi & Fallback WhatsApp -->
+              <div id="form-error" class="hidden mb-6 p-4 bg-gold-soft border border-gold rounded-[3px] text-xs text-deep space-y-3">
+                <p id="form-error-text" class="font-medium leading-relaxed"></p>
+                <div id="form-fallback-wrap" class="hidden pt-1">
+                  <a id="form-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 bg-sage hover:bg-sage-hover text-white text-xs font-semibold rounded-[3px] border border-gold transition-colors">
+                    Kirim Langsung via Aplikasi WhatsApp &rarr;
+                  </a>
+                </div>
+              </div>
+
+              <form id="school-contact-form" class="space-y-4" novalidate>
+                <div>
+                  <label for="input-nama" class="block text-xs font-semibold uppercase tracking-wider text-deep mb-1.5">
+                    Nama Orang Tua / Wali <span class="text-gold-dark">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="input-nama"
+                    name="nama"
+                    required
+                    placeholder="Masukkan nama lengkap Anda"
+                    class="w-full px-3.5 py-2.5 bg-white border border-rule focus:border-sage focus:outline-none rounded-[3px] text-sm text-ink placeholder:text-muted/60"
+                  />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="input-wa" class="block text-xs font-semibold uppercase tracking-wider text-deep mb-1.5">
+                      Nomor WhatsApp Orang Tua <span class="text-gold-dark">*</span>
+                    </label>
+                    <input
+                      type="tel"
+                      id="input-wa"
+                      name="whatsapp"
+                      required
+                      placeholder="08xxxxxxxxxx"
+                      class="w-full px-3.5 py-2.5 bg-white border border-rule focus:border-sage focus:outline-none rounded-[3px] text-sm text-ink placeholder:text-muted/60"
+                    />
+                  </div>
+                  <div>
+                    <label for="input-keperluan" class="block text-xs font-semibold uppercase tracking-wider text-deep mb-1.5">
+                      Topik Pertanyaan
+                    </label>
+                    <select
+                      id="input-keperluan"
+                      name="keperluan"
+                      class="w-full px-3.5 py-2.5 bg-white border border-rule focus:border-sage focus:outline-none rounded-[3px] text-sm text-ink"
+                    >
+                      <option value="Informasi PPDB">Informasi PPDB</option>
+                      <option value="Pendaftaran Siswa Baru">Pendaftaran Siswa Baru</option>
+                      <option value="Mutasi / Pindahan">Mutasi / Pindahan</option>
+                      <option value="Jadwal &amp; Kegiatan Sekolah">Jadwal &amp; Kegiatan Sekolah</option>
+                      <option value="Lainnya">Lainnya</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="input-pesan" class="block text-xs font-semibold uppercase tracking-wider text-deep mb-1.5">
+                    Pesan / Pertanyaan <span class="text-gold-dark">*</span>
+                  </label>
+                  <textarea
+                    id="input-pesan"
+                    name="pesan"
+                    rows="5"
+                    required
+                    placeholder="Tuliskan pertanyaan atau keperluan Anda secara singkat dan jelas..."
+                    class="w-full px-3.5 py-2.5 bg-white border border-rule focus:border-sage focus:outline-none rounded-[3px] text-sm text-ink placeholder:text-muted/60 resize-y"
+                  ></textarea>
+                </div>
+
+                <div class="pt-2">
+                  <button
+                    id="submit-btn"
+                    type="submit"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 bg-sage hover:bg-sage-hover disabled:opacity-65 disabled:cursor-not-allowed text-white text-sm font-semibold border border-gold rounded-[3px] transition-colors"
+                  >
+                    <svg id="submit-spinner" class="hidden animate-spin w-4 h-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle class="opacity-30" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3"></circle>
+                      <path class="opacity-95" fill="currentColor" d="M4 12a8 8 0 018-8v3a5 5 0 00-5 5H4z"></path>
+                    </svg>
+                    <span id="submit-btn-text">Kirim Pertanyaan via WhatsApp</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 7. FOOTER RESMI ==================== -->
+  <footer class="bg-sage-bar text-deep border-t-[1.5px] border-gold">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-gold/45">
+        <!-- Ringkasan Identitas Sekolah -->
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3">
+            <div class="p-[2px] border border-gold rounded-[3px] shrink-0 bg-paper">
+        // 4. Validasi & Pengiriman Formulir Pertanyaan Orang Tua / PPDB via Evolution API
+        var form = document.getElementById('school-contact-form');
+        var formSuccess = document.getElementById('form-success');
+        var formError = document.getElementById('form-error');
+        var formErrorText = document.getElementById('form-error-text');
+        var formFallbackWrap = document.getElementById('form-fallback-wrap');
+        var formFallbackLink = document.getElementById('form-fallback-link');
+        var submitBtn = document.getElementById('submit-btn');
+        var submitSpinner = document.getElementById('submit-spinner');
+        var submitBtnText = document.getElementById('submit-btn-text');
+
+        // Konfigurasi Evolution API
+        var EVO_CONFIG = {
+          baseUrl: 'https://evo.nganjuk.net',
+          instance: 'mufid',
+          apiKey: 'mufid123',
+          targetNumber: '6281232018686'
+        };
+
+        /**
+         * Mengubah status tombol submit saat proses pengiriman berlangsung.
+         */
+        function setLoadingState(isLoading) {
+          if (!submitBtn || !submitSpinner || !submitBtnText) return;
+          submitBtn.disabled = isLoading;
+          submitSpinner.classList.toggle('hidden', !isLoading);
+          submitBtnText.textContent = isLoading ? 'Mengirim Pesan...' : 'Kirim Pertanyaan via WhatsApp';
+        }
+
+        /**
+         * Menampilkan pesan error atau fallback WhatsApp apabila pengiriman API gagal.
+         */
+        function showErrorMessage(message, fallbackWaUrl) {
+          if (!formError || !formErrorText) return;
+          formErrorText.textContent = message;
+          formError.classList.remove('hidden');
+          formSuccess.classList.add('hidden');
+
+          if (fallbackWaUrl && formFallbackWrap && formFallbackLink) {
+            formFallbackLink.setAttribute('href', fallbackWaUrl);
+            formFallbackWrap.classList.remove('hidden');
+          } else if (formFallbackWrap) {
+            formFallbackWrap.classList.add('hidden');
+          }
+        }
+
+        /**
+         * Mengirim pesan teks ke Evolution API (mendukung v2 dan retry otomatis ke v1 jika HTTP 400).
+         */
+        async function sendViaEvolutionApi(messageText) {
+          var endpoint = EVO_CONFIG.baseUrl + '/message/sendText/' + EVO_CONFIG.instance;
+          var headers = {
+            'Content-Type': 'application/json',
+            'apikey': EVO_CONFIG.apiKey
+          };
+
+          // Percobaan pertama: format payload Evolution API v2
+          var response = await fetch(endpoint, {
+            method: 'POST',
+            headers: headers,
+            body: JSON.stringify({
+              number: EVO_CONFIG.targetNumber,
+              text: messageText
+            })
+          });
+
+          // Jika server mengembalikan 400 (indikasi format v1), lakukan retry otomatis dengan format v1
+          if (response.status === 400) {
+            response = await fetch(endpoint, {
+              method: 'POST',
+              headers: headers,
+              body: JSON.stringify({
+                number: EVO_CONFIG.targetNumber,
+                textMessage: {
+                  text: messageText
+                }
+              })
+            });
+          }
+
+          return response;
+        }
+
+        if (form) {
+          form.addEventListener('submit', async function (event) {
+            event.preventDefault();
+
+            var nama = document.getElementById('input-nama').value.trim();
+            var wa = document.getElementById('input-wa').value.trim();
+            var topik = document.getElementById('input-keperluan').value.trim();
+            var pesan = document.getElementById('input-pesan').value.trim();
+
+            if (!nama || !wa || !pesan) {
+              showErrorMessage('Mohon lengkapi Nama Orang Tua/Wali, Nomor WhatsApp, dan Pesan/Pertanyaan sebelum mengirimkan formulir.');
+              return;
+            }
+
+            if (wa.replace(/\D/g, '').length < 9) {
+              showErrorMessage('Mohon masukkan nomor WhatsApp yang valid (contoh: 0812xxxxxxxx) agar pihak sekolah dapat menghubungi Anda kembali.');
+              return;
+            }
+
+            // Format waktu kirim dalam Bahasa Indonesia (WIB)
+            var waktuKirim = new Date().toLocaleString('id-ID', {
+              day: '2-digit',
+              month: 'long',
+              year: 'numeric',
+              hour: '2-digit',
+              minute: '2-digit'
+            }) + ' WIB';
+
+            // Susun format pesan WhatsApp yang rapi
+            var formattedMessage = [
+              '*[PERTANYAAN WEBSITE SDN 2 PUTREN]*',
+              '',
+              'Nama Orang Tua/Wali : ' + nama,
+              'No. WA Orang Tua    : ' + wa,
+              'Topik Pertanyaan    : ' + topik,
+              'Waktu Pengiriman    : ' + waktuKirim,
+              '',
+              'Pesan / Pertanyaan:',
+              pesan
+            ].join('\n');
+
+            var fallbackUrl = 'https://wa.me/' + EVO_CONFIG.targetNumber + '?text=' + encodeURIComponent(formattedMessage);
+
+            formError.classList.add('hidden');
+            formSuccess.classList.add('hidden');
+            setLoadingState(true);
+
+            try {
+              var apiResponse = await sendViaEvolutionApi(formattedMessage);
+
+              if (apiResponse.ok) {
+                formSuccess.classList.remove('hidden');
+                form.reset();
+                formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+              } else {
+                showErrorMessage(
+                  'Pengiriman otomatis ke server WhatsApp sekolah sedang mengalami kendala (Status ' + apiResponse.status + '). Anda tetap dapat mengirimkan pesan ini secara langsung melalui tombol di bawah.',
+                  fallbackUrl
+                );
+              }
+            } catch (networkErr) {
+              console.error('Evolution API request failed:', networkErr);
+              showErrorMessage(
+                'Tidak dapat terhubung langsung ke layanan pengiriman otomatis (kendala jaringan atau pembatasan CORS browser). Silakan klik tombol di bawah untuk mengirim pertanyaan Anda langsung melalui aplikasi WhatsApp.',
+                fallbackUrl
+              );
+            } finally {
+              setLoadingState(false);
+            }
+          });
+        }
+      } catch (err) {
+        console.error('Terjadi kendala saat menjalankan skrip halaman:', err);
+      }
+    });
+  </script>
+</body>
+</html>
